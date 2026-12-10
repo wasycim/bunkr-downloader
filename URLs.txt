@@ -1,0 +1,21 @@
+# =====================================================================
+# bunkr-final Toplu Indirme Listesi (URLs.txt)
+# =====================================================================
+# Asagiya indirmek istediginiz Bunkr album veya dosya linklerini alt alta yazin.
+#
+# Kullanim:
+#   - Her satira bir URL yazin (bos satirlar ve # ile baslayan yorumlar yok sayilir).
+#   - Sistem her albumu kendi baslik + ID klasorune sirayla ayiklayip indirir:
+#       Downloads/<Album Adi> (<Album ID>)/
+#   - Isterseniz [Klasor Adi] seklinde baslik acarak alt klasor olusturabilirsiniz:
+#       Downloads/<Klasor Adi>/<Album Adi> (<Album ID>)/
+#   - [] veya [default] yazarak tekrar ana Downloads klasorune donebilirsiniz.
+#
+# Ornekler (basindaki # isaretini kaldirip kendi linklerinizi ekleyin):
+# [Favoriler]
+# https://bunkr.bz/a/ORkehm65
+#
+# []
+# https://bunkr.si/a/PUK068QE
+# https://bunkr.fi/f/gBrv5f8tAGlGW
+# =====================================================================

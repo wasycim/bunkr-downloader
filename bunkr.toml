@@ -1,0 +1,48 @@
+# =====================================================================
+# bunkr-final Kisisel Yapilandirma Dosyasi (bunkr.toml)
+# Komut satirindan verilen parametreler her zaman buradaki degerlere baskin gelir.
+# =====================================================================
+
+# Toplu indirmede okunacak URL listesi dosyasi
+urls_file = "URLs.txt"
+
+# Indirilen dosyalarin kaydedilecegi ozel ana klasor (bos birakilirsa bu klasorun icindeki Downloads/ kullanilir)
+# custom_path = "D:/Arsiv/Bunkr"
+
+# 'Downloads' ana alt klasorunu atla (false = Downloads/ icinde tut)
+no_download_folder = false
+
+# Album adi klasorunu atla (false = her album icin ayri klasor ac)
+no_album_folder = false
+
+# Her album icinde dosyalari turlerine gore alt klasorlere ayir (Videos, Images, Audio, Archives, Other)
+sort_by_type = false
+
+# Yeni eklenen ogeleri yakalamak icin daha once indirilmis album sayfalarini yeniden tara
+refresh = false
+
+# Orijinal dosya adlarini koru (false = sunucudaki benzersiz kimlikli ad kullanilir)
+clean_name = false
+
+# Indirmesi eksiksiz biten URL'leri URLs.txt icinde '# [DONE]' olarak isaretle
+mark_completed = false
+
+# Parcali indirme baglanti sayisi (1 = parcali indirmeyi kapat) ve hata tekrar limiti
+connections = 4
+max_retries = 5
+
+# Toplam indirme hizi siniri (KB/sn) - sinirsiz icin yorum satirinda birakin
+# rate_limit = 2000
+
+# Ayni anda islenecek album sayisi (1 = sirayla tek tek albüm indirir)
+max_concurrent_urls = 1
+
+# Disk alani ve sunucu cevrimdisi kontrollerini kapatma ayarlari
+disable_disk_check = false
+disable_server_check = false
+disable_ui = false
+dry_run = false
+
+# Dosya adi filtreleri (istege bagli)
+# ignore = ["sample", "trailer"]
+# include = [".mp4", ".mkv"]

@@ -1,0 +1,18 @@
+# Python gecici ve derleme dosyalari
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+
+# Indirme ciktilari ve calisma kayitlari
+Downloads/
+Backups/
+*.log
+*.bak
+failed_urls.txt
+.bunkr_state.json
